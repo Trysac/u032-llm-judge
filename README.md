@@ -1,7 +1,6 @@
 # llm-judge
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-llm-judge)](https://pypi.org/project/trysac-llm-judge/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-llm-judge)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u032-llm-judge/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u032-llm-judge/actions/workflows/ci.yml)
 
 LLM-as-judge with versioned rubrics, strict per-criterion score parsing with one bounded re-ask, and quadratic weighted kappa calibration
@@ -12,10 +11,12 @@ LLM judge prompts written ad hoc drift between runs, return text that cannot be 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-llm-judge
+pip install "git+https://github.com/Trysac/u032-llm-judge"
 # or
-uv add trysac-llm-judge
+uv add "git+https://github.com/Trysac/u032-llm-judge"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies. The import name is `llm_judge`.
